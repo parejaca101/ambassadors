@@ -1,0 +1,224 @@
+/* 1. Google Fonts*/
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&family=Raleway:wght@300;500;700&family=Fredoka+One&display=swap');
+
+/* 2. Global Styles*/
+body {
+  font-family: 'Raleway', sans-serif;
+  background-color: #ffffff; /* White background instead of bluish tones */
+  color: #333;
+  scroll-behavior: smooth;
+}
+
+/* 3. Color Variables*/
+:root {
+  --jmu-purple: #4b2e83;
+  --jmu-purple-light: #6a4ca3;
+  --jmu-gold: #ffd700;
+  --text-dark: #333;
+}
+
+/* 4. Navbar*/
+.navbar {
+  background-color: var(--jmu-purple);
+  font-family: 'Montserrat', sans-serif;
+  letter-spacing: 0.5px;
+}
+.navbar-brand {
+  font-family: 'Fredoka One', cursive; /* Bolder, friendlier, Gen Z look */
+  font-size: 1.75rem;
+  color: var(--jmu-gold) !important;
+  letter-spacing: 1px;
+}
+.navbar-nav .nav-link {
+  color: #fff !important;
+  transition: color 0.3s ease;
+  font-weight: 500;
+}
+.navbar-nav .nav-link:hover {
+  color: var(--jmu-gold) !important;
+}
+.navbar-nav .nav-link.active {
+  color: var(--jmu-gold) !important;
+  font-weight: 700;
+}
+
+/* 5. Header Hero Section*/
+header {
+  background: #ffffff !important; /* White instead of blue/purple */
+  text-align: center;
+  padding: 100px 0;
+}
+header h1 {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 3.5rem;
+  font-weight: 800;
+  color: var(--jmu-purple);
+}
+header p.lead {
+  font-size: 1.4rem;
+  font-weight: 500;
+  margin-bottom: 20px;
+  color: #444;
+}
+.hero-image-wrapper {
+  padding-top: 30px;
+  padding-bottom: 30px;
+}
+
+.hero-image {
+  width: 60%;
+  max-width: 600px;
+  aspect-ratio: 16 / 9;   /* keeps a consistent ratio */
+  height: auto;           /* avoids distortion */
+  object-fit: cover;      /* ensures clean cropping */
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.15);
+}
+
+header .btn-light {
+  color: var(--jmu-purple);
+  border: 2px solid var(--jmu-gold);
+  font-weight: 700;
+  padding: 12px 28px;
+  border-radius: 40px;
+  transition: 0.25s ease;
+}
+header .btn-light:hover {
+  background-color: var(--jmu-gold);
+  color: var(--jmu-purple);
+  transform: translateY(-3px);
+}
+
+/* ===========================
+   6. Section Spacing + Headings
+   =========================== */
+section {
+  padding: 90px 0;
+  scroll-margin-top: 80px;
+}
+section h2 {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 2.4rem;
+  font-weight: 800;
+  color: var(--jmu-purple);
+  margin-bottom: 1rem;
+}
+section h2::after {
+  content: '';
+  display: block;
+  width: 70px;
+  height: 5px;
+  background-color: var(--jmu-gold);
+  margin: 12px auto 0;
+  border-radius: 50px;
+}
+
+/* ===========================
+   7. Cards
+   =========================== */
+.card {
+  border: none;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: 0.25s ease;
+  border-radius: 0.75rem;
+}
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 18px rgba(0,0,0,0.15);
+}
+.card-title {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1.2rem;
+  color: var(--jmu-purple);
+  font-weight: 700;
+}
+.card-text {
+  color: #555;
+  font-size: 0.95rem;
+}
+
+/* Card Images */
+.card img {
+  height: 250px;
+  object-fit: cover;
+  border-top-left-radius: 0.75rem;
+  border-top-right-radius: 0.75rem;
+}
+
+/* Advisors Section */
+.advisor-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 40px;
+    margin-top: 30px;
+}
+
+.advisor-card {
+    text-align: center;
+    padding: 20px;
+}
+
+.advisor-photo {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 50%;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.15);
+    margin-bottom: 15px;
+}
+
+
+/* ===========================
+   8. Carousel Styles
+   =========================== */
+.carousel-item img {
+  height: 420px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+.carousel-caption h5 {
+  font-family: 'Montserrat', sans-serif;
+  color: var(--jmu-gold);
+  font-weight: 800;
+  text-shadow: 0 2px 6px rgba(0,0,0,0.7);
+}
+.carousel-caption p {
+  color: #fff;
+  font-weight: 500;
+  text-shadow: 0 2px 4px rgba(0,0,0,0.7);
+}
+
+/* ===========================
+   9. Contact Form
+   =========================== */
+form .form-label {
+  font-family: 'Montserrat', sans-serif;
+  color: var(--jmu-purple);
+  font-weight: 600;
+}
+form .btn-primary {
+  background-color: var(--jmu-purple);
+  border-color: var(--jmu-purple);
+  font-weight: 700;
+  border-radius: 40px;
+  transition: 0.25s ease;
+}
+form .btn-primary:hover {
+  background-color: var(--jmu-purple-light);
+  transform: translateY(-2px);
+}
+
+/* ===========================
+   10. Footer
+   =========================== */
+footer {
+  background-color: var(--jmu-purple);
+  padding: 20px 0;
+}
+footer p {
+  font-family: 'Montserrat', sans-serif;
+  color: var(--jmu-gold);
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  margin: 0;
+}
